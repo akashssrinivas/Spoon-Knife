@@ -1,20 +1,24 @@
-<!DOCTYPE html>
-
-<html>
+﻿<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Spoon-Knife</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="welcome.js" defer></script>
 </head>
-
 <body>
+  <main class="project">
+    <div class="project-content">
+      <p class="project-name">Spoon-Knife</p>
+      <h1>Build with Codex - Practice Project</h1>
+      <p class="original-copy">Fork me? Fork you, @octocat!</p>
 
-<img src="forkit.gif" id="octocat" alt="" />
+      <img src="forkit.gif" id="octocat" alt="" hidden>
 
-<!-- Feel free to change this text here -->
-<p>
-  Fork me? Fork you, @octocat!
-</p>
-
+      <button type="button" id="welcome-button">Say hello <span aria-hidden="true">↗</span></button>
+      <p id="welcome-message" role="status"></p>
+    </div>
+  </main>
 </body>
 </html>
